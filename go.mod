@@ -1,4 +1,4 @@
-module github.com/c-airr/flit
+module github.com/realairr/flit
 
 go 1.26.2
 

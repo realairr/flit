@@ -4,7 +4,7 @@ package ui
 import (
 	"math"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 // Point and Size are aliases: ui.Size and draw.Size are the same type, not

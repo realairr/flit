@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // Widget is an immutable description of a piece of UI. Widgets are small
 // structs, created anew on every build and thrown away; the persistent

@@ -13,8 +13,8 @@ import (
 	"gioui.org/unit"
 	"gioui.org/widget"
 
-	"github.com/c-airr/flit/backend/gio/fonts"
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/backend/gio/fonts"
+	"github.com/realairr/flit/draw"
 )
 
 // unbounded is a pixel size larger than any window, used for "no limit".

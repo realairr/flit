@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/c-airr/flit/draw"
-	"github.com/c-airr/flit/internal/fakebackend"
+	"github.com/realairr/flit/draw"
+	"github.com/realairr/flit/internal/fakebackend"
 )
 
 // pad is a 100x40 Pressable that shows its label and state as text,

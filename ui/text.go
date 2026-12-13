@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // TextWidget shows a string. Create it with Text.
 type TextWidget struct {

@@ -12,8 +12,8 @@ import (
 	"gioui.org/op/clip"
 	"gioui.org/unit"
 
-	"github.com/c-airr/flit/draw"
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/draw"
+	"github.com/realairr/flit/ui"
 )
 
 // Options configure the window.

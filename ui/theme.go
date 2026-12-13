@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // Theme holds the colors and sizes that widgets fall back to when an option
 // is not set, so an unstyled tree already looks finished.

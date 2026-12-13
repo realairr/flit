@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // paintNode paints n and its subtree. Offsets are relative to the parent,
 // draw commands are absolute, so the origin is accumulated on the way down.

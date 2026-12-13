@@ -3,7 +3,7 @@ package gio
 import (
 	"gioui.org/io/pointer"
 
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/ui"
 )
 
 // pointerConverter turns Gio pointer events into ui.PointerEvents. v1

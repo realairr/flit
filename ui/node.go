@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 // node is the persistent instance behind a widget. Widgets are rebuilt all

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/c-airr/flit/backend/gio"
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/backend/gio"
+	"github.com/realairr/flit/ui"
 )
 
 type Task struct {

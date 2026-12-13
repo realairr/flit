@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // Align says where children go along an axis.
 type Align int

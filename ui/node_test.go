@@ -3,7 +3,7 @@ package ui
 import (
 	"testing"
 
-	"github.com/c-airr/flit/internal/fakebackend"
+	"github.com/realairr/flit/internal/fakebackend"
 )
 
 func newTestTree(root Widget) *tree {

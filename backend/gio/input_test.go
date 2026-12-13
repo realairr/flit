@@ -6,7 +6,7 @@ import (
 	"gioui.org/f32"
 	"gioui.org/io/pointer"
 
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/ui"
 )
 
 func TestConvertPointer(t *testing.T) {

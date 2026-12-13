@@ -3,7 +3,7 @@ package ui
 import (
 	"sync"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 // App runs a widget tree: it rebuilds what changed, lays it out and paints

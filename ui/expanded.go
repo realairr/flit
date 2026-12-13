@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // ExpandedWidget makes a child of a Row or Column take the space left over
 // by its siblings. Create it with Expanded or Spacer.

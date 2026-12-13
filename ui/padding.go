@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // PaddingWidget puts empty space around its child. Create it with Padding.
 type PaddingWidget struct {

@@ -18,7 +18,7 @@ into a `draw.List`. Gio appears only in `backend/gio/fonts` and the spike.
 
 ## Global Constraints
 
-- Module `github.com/c-airr/flit`. Code, comments, commit messages in English.
+- Module `github.com/realairr/flit`. Code, comments, commit messages in English.
 - `ui` and `draw` must not import Gio and must not use cgo:
   `GOOS=linux go vet ./draw/... ./ui/...` passes.
 - Coordinates: absolute logical pixels, `float32`.

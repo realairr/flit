@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/c-airr/flit/draw"
-	"github.com/c-airr/flit/internal/fakebackend"
+	"github.com/realairr/flit/draw"
+	"github.com/realairr/flit/internal/fakebackend"
 )
 
 // frame runs one frame of a in a 200x100 viewport and returns the painted list.

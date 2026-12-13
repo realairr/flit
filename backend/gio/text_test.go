@@ -3,7 +3,7 @@ package gio
 import (
 	"testing"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 var (

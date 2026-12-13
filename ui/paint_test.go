@@ -3,7 +3,7 @@ package ui
 import (
 	"testing"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 // paintRoot lays out root in a 200x100 viewport and paints it.

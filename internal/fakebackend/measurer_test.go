@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 func TestMeasure(t *testing.T) {

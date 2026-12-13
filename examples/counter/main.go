@@ -4,8 +4,8 @@ package main
 import (
 	"strconv"
 
-	"github.com/c-airr/flit/backend/gio"
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/backend/gio"
+	"github.com/realairr/flit/ui"
 )
 
 func main() {

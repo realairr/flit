@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/c-airr/flit/draw"
+	"github.com/realairr/flit/draw"
 )
 
 // firstLine is the first command of a painted list: the button's background.

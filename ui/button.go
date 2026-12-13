@@ -1,6 +1,6 @@
 package ui
 
-import "github.com/c-airr/flit/draw"
+import "github.com/realairr/flit/draw"
 
 // optional is a value plus whether it was set. It lets a zero value (a
 // transparent color, no padding) be chosen on purpose instead of meaning

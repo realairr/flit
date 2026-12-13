@@ -19,8 +19,8 @@ package main
 import (
 	"strconv"
 
-	"github.com/c-airr/flit/backend/gio"
-	"github.com/c-airr/flit/ui"
+	"github.com/realairr/flit/backend/gio"
+	"github.com/realairr/flit/ui"
 )
 
 func main() {
@@ -51,13 +51,13 @@ More in [`examples/`](examples): `counter` (above) and `todo` (a list with `Expa
 ## Install and run
 
 ```sh
-go get github.com/c-airr/flit
+go get github.com/realairr/flit
 ```
 
 To run the examples from a clone:
 
 ```sh
-git clone https://github.com/c-airr/flit
+git clone https://github.com/realairr/flit
 cd flit
 go run ./examples/counter
 go run ./examples/todo
